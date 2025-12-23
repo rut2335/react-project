@@ -17,8 +17,9 @@ function Routs() {
                 <Route path="/login" element={<Login />} />
                 <Route path="/register" element={<Register />} />
                 <Route path="/dashboard" element={<RoleGuard allowedRoles={['admin', 'agent', 'customer']}><Dashboard /></RoleGuard>} >
-                    <Route path="tickets" element={<Tickets />} />
-                    <Route path="new" element={<RoleGuard allowedRoles={['customer']}><AddTickets /></RoleGuard>} />
+                    <Route path="tickets" element={<Tickets />} >
+                        <Route path="new" element={<RoleGuard allowedRoles={['customer']}><AddTickets /></RoleGuard>} />
+                    </Route>
                     <Route path="tickets/:id" element={<TicketDetail />} />
                     <Route path="users" element={<RoleGuard allowedRoles={['admin']}><UserManagement /></RoleGuard>} />
                     <Route path="statusPriority" element={<RoleGuard allowedRoles={['admin']}><PriorityStatus /></RoleGuard>} />

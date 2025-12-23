@@ -18,7 +18,7 @@ const CustomerDashboard = () => {
                 <Button variant="contained" color="primary" onClick={() => navigate('tickets')}>
                     לצפייה בפניות שלי
                 </Button>
-                <Button variant="contained" color="primary" onClick={() => navigate('new')}>
+                <Button variant="contained" color="primary" onClick={() => navigate('tickets/new')}>
                     יצירת פנייה חדשה
                 </Button>
                 <Button variant="contained" color="primary" onClick={() => {

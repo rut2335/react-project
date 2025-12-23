@@ -23,7 +23,7 @@ export default function RoleGuard({ children, allowedRoles }: RoleGuardProps) {
                 return;
             }
         }
-    }, [isAuthenticated, user, isLoading, , navigate, allowedRoles]);
+    }, [isAuthenticated, user, isLoading, navigate]);
 
     if (isLoading) {
         return <Loader />;

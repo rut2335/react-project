@@ -1,4 +1,4 @@
-import Routs from "./routs"
+import Routs from "./routes"
 
 function App() {
 

@@ -1,6 +1,6 @@
 import { useEffect, useState, createContext, useContext } from "react";
 import type { User } from "../model/user";
-import Louding from "../components/loading";
+import Loading from "../components/loading";
 
 interface AuthContextType {
   user: User | null;
@@ -55,7 +55,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
 
   return (
     <AuthContext.Provider value={value}>
-      {isLoading ? <Louding /> : children}
+      {isLoading ? <Loading /> : children}
     </AuthContext.Provider>
   );
 }
